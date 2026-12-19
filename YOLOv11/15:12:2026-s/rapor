@@ -1,0 +1,1 @@
+epochs=100, patience=20, imgsz=960, batch=8, seed=42, cos_lr=True, close_mosaic=15
